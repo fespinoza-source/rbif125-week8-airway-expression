@@ -1,0 +1,12 @@
+name: rbif125-airway
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - jupyterlab=4
+  - ipykernel
+  - numpy=2.3.5
+  - pandas=2.2.3
+  - scipy=1.17.0
+  - matplotlib=3.10.8
+  - statsmodels>=0.14.5,<0.16
